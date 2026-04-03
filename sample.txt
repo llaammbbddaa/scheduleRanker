@@ -1,0 +1,56 @@
+Schedule #1241
+  Total Credits: 15
+  Selected Sections:
+    - ECE2200 - Introduction to Microelectronic Circuits | 06-LEC | Class 74102 | We 7:00PM-9:45PM | Bldg 9 Rm 243
+    - ECE2200 - Introduction to Microelectronic Circuits Laboratory | 04-LAB | Class 74106 | Th 7:00PM-9:50PM | Bldg 9 Rm 431
+    - ECE3101 - Signals and Systems | 01-LEC | Class 74123 | MoWe 11:30AM-12:45PM | Bldg 9 Rm 133
+    - ECE3300 - Digital Circuit Design Using Verilog | 02-LEC | Class 74140 | MoWe 1:00PM-2:15PM | Bldg 9 Rm 409
+    - ECE3300 - Digital Circuit Design Using Verilog Laboratory | 03-LAB | Class 74144 | Mo 7:00PM-9:50PM | Bldg 9 Rm 435
+    - ECE3301 - Introduction to Microcontrollers | 02-LEC | Class 74146 | TuTh 1:00PM-2:15PM | Bldg 9 Rm 219
+    - ECE3301 - Introduction to Microcontrollers Laboratory | 01-LAB | Class 74149 | Tu 6:00PM-8:50PM | Bldg 9 Rm 111
+  Weekly Grid:
+    Mo: ECE3101 - Signals and Systems [01-LEC] 11:30AM-12:45PM | ECE3300 - Digital Circuit Design Using Verilog Laboratory [03-LAB] 7:00PM-9:50PM | ECE3300 - Digital Circuit Design Using Verilog [02-LEC] 1:00PM-2:15PM
+    Tu: ECE3301 - Introduction to Microcontrollers Laboratory [01-LAB] 6:00PM-8:50PM | ECE3301 - Introduction to Microcontrollers [02-LEC] 1:00PM-2:15PM
+    We: ECE2200 - Introduction to Microelectronic Circuits [06-LEC] 7:00PM-9:45PM | ECE3101 - Signals and Systems [01-LEC] 11:30AM-12:45PM | ECE3300 - Digital Circuit Design Using Verilog [02-LEC] 1:00PM-2:15PM
+    Th: ECE2200 - Introduction to Microelectronic Circuits Laboratory [04-LAB] 7:00PM-9:50PM | ECE3301 - Introduction to Microcontrollers [02-LEC] 1:00PM-2:15PM
+    Fr: --
+    Sa: --
+    Su: --
+
+Schedule #1242
+  Total Credits: 15
+  Selected Sections:
+    - ECE2200 - Introduction to Microelectronic Circuits | 06-LEC | Class 74102 | We 7:00PM-9:45PM | Bldg 9 Rm 243
+    - ECE2200 - Introduction to Microelectronic Circuits Laboratory | 04-LAB | Class 74106 | Th 7:00PM-9:50PM | Bldg 9 Rm 431
+    - ECE3101 - Signals and Systems | 02-LEC | Class 74124 | MoWe 1:00PM-2:15PM | Bldg 9 Rm 405
+    - ECE3300 - Digital Circuit Design Using Verilog | 01-LEC | Class 74139 | MoWe 11:30AM-12:45PM | Bldg 9 Rm 307
+    - ECE3300 - Digital Circuit Design Using Verilog Laboratory | 03-LAB | Class 74144 | Mo 7:00PM-9:50PM | Bldg 9 Rm 435
+    - ECE3301 - Introduction to Microcontrollers | 02-LEC | Class 74146 | TuTh 1:00PM-2:15PM | Bldg 9 Rm 219
+    - ECE3301 - Introduction to Microcontrollers Laboratory | 01-LAB | Class 74149 | Tu 6:00PM-8:50PM | Bldg 9 Rm 111
+  Weekly Grid:
+    Mo: ECE3101 - Signals and Systems [02-LEC] 1:00PM-2:15PM | ECE3300 - Digital Circuit Design Using Verilog Laboratory [03-LAB] 7:00PM-9:50PM | ECE3300 - Digital Circuit Design Using Verilog [01-LEC] 11:30AM-12:45PM
+    Tu: ECE3301 - Introduction to Microcontrollers Laboratory [01-LAB] 6:00PM-8:50PM | ECE3301 - Introduction to Microcontrollers [02-LEC] 1:00PM-2:15PM
+    We: ECE2200 - Introduction to Microelectronic Circuits [06-LEC] 7:00PM-9:45PM | ECE3101 - Signals and Systems [02-LEC] 1:00PM-2:15PM | ECE3300 - Digital Circuit Design Using Verilog [01-LEC] 11:30AM-12:45PM
+    Th: ECE2200 - Introduction to Microelectronic Circuits Laboratory [04-LAB] 7:00PM-9:50PM | ECE3301 - Introduction to Microcontrollers [02-LEC] 1:00PM-2:15PM
+    Fr: --
+    Sa: --
+    Su: --
+
+Schedule #1243
+  Total Credits: 15
+  Selected Sections:
+    - ECE2200 - Introduction to Microelectronic Circuits | 05-LEC | Class 74101 | Fr 7:00PM-9:45PM | Bldg 9 Rm 405
+    - ECE2200 - Introduction to Microelectronic Circuits Laboratory | 05-LAB | Class 74107 | Fr 8:00AM-10:50AM | Bldg 9 Rm 435
+    - ECE3101 - Signals and Systems | 01-LEC | Class 74123 | MoWe 11:30AM-12:45PM | Bldg 9 Rm 133
+    - ECE3300 - Digital Circuit Design Using Verilog | 03-LEC | Class 74141 | Mo 4:00PM-6:45PM | Bldg 9 Rm 435
+    - ECE3300 - Digital Circuit Design Using Verilog Laboratory | 02-LAB | Class 74143 | Tu 4:00PM-6:50PM | Bldg 9 Rm 435
+    - ECE3301 - Introduction to Microcontrollers | 02-LEC | Class 74146 | TuTh 1:00PM-2:15PM | Bldg 9 Rm 219
+    - ECE3301 - Introduction to Microcontrollers Laboratory | 05-LAB | Class 74153 | We 7:00PM-9:50PM | Bldg 9 Rm 503
+  Weekly Grid:
+    Mo: ECE3101 - Signals and Systems [01-LEC] 11:30AM-12:45PM | ECE3300 - Digital Circuit Design Using Verilog [03-LEC] 4:00PM-6:45PM
+    Tu: ECE3300 - Digital Circuit Design Using Verilog Laboratory [02-LAB] 4:00PM-6:50PM | ECE3301 - Introduction to Microcontrollers [02-LEC] 1:00PM-2:15PM
+    We: ECE3101 - Signals and Systems [01-LEC] 11:30AM-12:45PM | ECE3301 - Introduction to Microcontrollers Laboratory [05-LAB] 7:00PM-9:50PM
+    Th: ECE3301 - Introduction to Microcontrollers [02-LEC] 1:00PM-2:15PM
+    Fr: ECE2200 - Introduction to Microelectronic Circuits Laboratory [05-LAB] 8:00AM-10:50AM | ECE2200 - Introduction to Microelectronic Circuits [05-LEC] 7:00PM-9:45PM
+    Sa: --
+    Su: --
